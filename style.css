@@ -1,0 +1,50 @@
+body{
+    text-align: center;
+    margin-top:250px ;
+}
+
+.main{
+    border: solid white 3px;
+    height: 350px;
+    width: 600px;
+    margin-left: 450px;
+    background-color: rgb(178, 210, 211);
+    border-radius: 15px;
+}
+.cont{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+
+}
+.mole{
+    background-color: gray;
+    border: solid gray 1px;
+    height: 120px;
+    width: 120px;
+    border-radius: 100%;
+    margin-right: 20px;
+    margin-top:50px;
+}
+.mole:hover{
+    background-color: beige;
+}
+
+
+#scr{
+    font-size: 20px;
+}
+
+#num{
+    font-size: 20px;
+}
+#wam{
+    margin-bottom: 40px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 35px;
+}
+
+
